@@ -637,7 +637,7 @@ export default function Admin() {
                       </div>
                       <div>
                         <span className="text-gray-500">Contact:</span>
-                        <p className="font-medium text-gray-900">contact@psquarellc.com</p>
+                        <p className="font-medium text-gray-900">hr@psquaresoft.com</p>
                       </div>
                       <div>
                         <span className="text-gray-500">Admin Password:</span>
